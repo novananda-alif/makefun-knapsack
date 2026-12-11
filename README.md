@@ -1,0 +1,2 @@
+[![make.fun](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313.svg)](https://make.fun) [![rank](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/novananda-alif/makefun-knapsack/rank.svg)](https://make.fun) [![reward](https://make.fun/badge/u-hamsyh-0-1-knapsack-blitz-fastest-solver-wins-ccf0b313/novananda-alif/makefun-knapsack/reward.svg)](https://make.fun)
+# knapsack
